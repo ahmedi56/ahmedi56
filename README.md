@@ -1,15 +1,15 @@
 <div align="center">
 
 <!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&height=180&section=header&text=Ahmed%20Jatlaoui&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20%26%20AI%20Engineer&descAlignY=58&descSize=18" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&height=180&section=header&text=Ahmed%20Jatlaoui&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20and%20AI%20Engineer&descAlignY=58&descSize=18" width="100%" />
 
 <!-- Social & Portfolio Links -->
 <p>
-  <a href="https://ahmedi56.github.io" target="_blank">
+  <a href="https://ahmedjatlaoui.vercel.app" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=three.js&logoColor=white" alt="Portfolio" />
   </a>
-  <a href="mailto:contact@example.com">
-    <img src="https://img.shields.io/badge/Contact-2563EB?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  <a href="https://www.linkedin.com/in/ahmed-jatlaoui-7a88bb347" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-2563EB?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
 </p>
 
@@ -56,9 +56,9 @@ Full-Stack & AI Engineer based in **Sousse, Tunisia**, focused on building **Mod
 
 | Project | What It Does | Core Stack |
 | :--- | :--- | :--- |
-| **[Revelen](https://github.com/ahmedi56/Revelen)** | Educational MCP server and local proxy turning binary reverse engineering into a step-by-step learning experience. | `TypeScript` `MCP` `Node.js` |
+| **[Revelen](https://github.com/ahmedi56/revelen)** | Educational MCP server and local proxy turning binary reverse engineering into a step-by-step learning experience. | `TypeScript` `MCP` `Node.js` |
 | **[Wardin](https://github.com/ahmedi56/warrantyly-)** | Smart warranty management and receipt-tracking application built to organize product coverage and expiration alerts. | `TypeScript` `Full-Stack` |
-| **[Freshly](https://github.com/ahmedi56/Freshly)** | Full-stack cleaning-services marketplace with Next.js web apps, Expo mobile app, and Express/SQLite API. | `Next.js` `Expo` `Express` `SQLite` |
+| **[Freshly](https://github.com/ahmedi56/freshly)** | Full-stack cleaning-services marketplace with Next.js web apps, Expo mobile app, and Express/SQLite API. | `Next.js` `Expo` `Express` `SQLite` |
 
 ---
 
