@@ -1,13 +1,70 @@
-### Hi, I'm Ahmed 👋
+<div align="center">
 
-Full-Stack & AI Engineer focused on building developer tools, MCP servers, web platforms, and cross-platform mobile applications.
+<!-- Header Banner -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&height=180&section=header&text=Ahmed%20Jatlaoui&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20%26%20AI%20Engineer&descAlignY=58&descSize=18" width="100%" />
 
-#### 🛠️ Tech Stack
-- **Frontend & Mobile:** TypeScript, React, Next.js, Three.js, React Native (Expo), Dart
-- **Backend & Data:** Node.js, Sails.js, Express, Python (FastAPI), SQLite, MongoDB
-- **AI & Tooling:** Model Context Protocol (MCP), Local LLM Inference (`llama.cpp`), Agent Workflows
+<!-- Social & Portfolio Links -->
+<p>
+  <a href="https://ahmedi56.github.io" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=three.js&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="mailto:contact@example.com">
+    <img src="https://img.shields.io/badge/Contact-2563EB?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>
 
-#### 🚀 Highlighted Projects
-- **[Revelen](https://github.com/ahmedi56/Revelen)** : Educational MCP server and local proxy turning binary reverse engineering into a step-by-step learning experience.
-- **[Wardin](https://github.com/ahmedi56/warrantyly-)** : Smart warranty management and receipt-tracking application built to organize product coverage and expiration alerts.
-- **[Freshly](https://github.com/ahmedi56/Freshly)** : Full-stack cleaning-services marketplace with Next.js web apps, Expo mobile app, and Express/SQLite API.
+</div>
+
+---
+
+### 👨‍💻 About Me
+
+Full-Stack & AI Engineer based in **Sousse, Tunisia**, focused on building **Model Context Protocol (MCP) developer tools**, scalable web platforms, and cross-platform mobile applications.
+
+---
+
+### 🛠️ Tech Stack
+
+<div align="center">
+
+**Frontend & Mobile**  
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
+![Expo](https://img.shields.io/badge/React_Native_/_Expo-000020?style=flat-square&logo=expo&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
+
+**Backend & Databases**  
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+
+**AI & Developer Tooling**  
+![MCP](https://img.shields.io/badge/Model_Context_Protocol-2563EB?style=flat-square&logo=anthropic&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+</div>
+
+---
+
+### 🚀 Featured Builds
+
+| Project | What It Does | Core Stack |
+| :--- | :--- | :--- |
+| **[Revelen](https://github.com/ahmedi56/Revelen)** | Educational MCP server and local proxy turning binary reverse engineering into a step-by-step learning experience. | `TypeScript` `MCP` `Node.js` |
+| **[Wardin](https://github.com/ahmedi56/warrantyly-)** | Smart warranty management and receipt-tracking application built to organize product coverage and expiration alerts. | `TypeScript` `Full-Stack` |
+| **[Freshly](https://github.com/ahmedi56/Freshly)** | Full-stack cleaning-services marketplace with Next.js web apps, Expo mobile app, and Express/SQLite API. | `Next.js` `Expo` `Express` `SQLite` |
+
+---
+
+### 📊 GitHub Activity
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ahmedi56&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmedi56&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" />
+</div>
