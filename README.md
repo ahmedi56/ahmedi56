@@ -1,14 +1,14 @@
 <div align="center">
 
 <!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&height=180&section=header&text=Ahmed%20Jatlaoui&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20and%20AI%20Engineer&descAlignY=58&descSize=18" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&height=180&section=header&text=Ahmed%20Jatlaoui&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20and%20AI%20Engineer&descAlignY=58&descSize=18" alt="Ahmed Jatlaoui - Full-Stack and AI Engineer" width="100%" />
 
 <!-- Social & Portfolio Links -->
 <p>
-  <a href="https://ahmedjatlaoui.vercel.app" target="_blank">
+  <a href="https://ahmedjatlaoui.vercel.app" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=three.js&logoColor=white" alt="Portfolio" />
   </a>
-  <a href="https://www.linkedin.com/in/ahmed-jatlaoui-7a88bb347" target="_blank">
+  <a href="https://www.linkedin.com/in/ahmed-jatlaoui-7a88bb347" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/LinkedIn-2563EB?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
 </p>
@@ -17,13 +17,13 @@
 
 ---
 
-### 👨‍💻 About Me
+### ![About](https://img.shields.io/badge/About-0F172A?style=flat-square&logo=gitbook&logoColor=white)
 
 Full-Stack & AI Engineer based in **Sousse, Tunisia**, focused on building **Model Context Protocol (MCP) developer tools**, scalable web platforms, and cross-platform mobile applications.
 
 ---
 
-### 🛠️ Tech Stack
+### ![Tech Stack](https://img.shields.io/badge/Tech%20Stack-0F172A?style=flat-square&logo=codesandbox&logoColor=white)
 
 <div align="center">
 
@@ -52,7 +52,7 @@ Full-Stack & AI Engineer based in **Sousse, Tunisia**, focused on building **Mod
 
 ---
 
-### 🚀 Featured Builds
+### ![Featured Builds](https://img.shields.io/badge/Featured%20Builds-0F172A?style=flat-square&logo=rocket&logoColor=white)
 
 | Project | What It Does | Core Stack |
 | :--- | :--- | :--- |
@@ -62,9 +62,9 @@ Full-Stack & AI Engineer based in **Sousse, Tunisia**, focused on building **Mod
 
 ---
 
-### 📊 GitHub Activity
+### ![GitHub Activity](https://img.shields.io/badge/GitHub%20Activity-0F172A?style=flat-square&logo=github&logoColor=white)
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ahmedi56&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmedi56&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ahmedi56&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmedi56&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages" />
 </div>
