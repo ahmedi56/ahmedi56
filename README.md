@@ -65,6 +65,6 @@ Full-Stack & AI Engineer based in **Sousse, Tunisia**, focused on building **Mod
 ### ![GitHub Activity](https://img.shields.io/badge/GitHub%20Activity-0F172A?style=flat-square&logo=github&logoColor=white)
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ahmedi56&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmedi56&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ahmedi56&show_icons=true&hide_border=true&bg_color=ffffff&title_color=0f172a&icon_color=2563eb&text_color=1e293b" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmedi56&layout=compact&hide_border=true&bg_color=ffffff&title_color=0f172a&text_color=1e293b" alt="Top Languages" />
 </div>
