@@ -1,70 +1,49 @@
 <div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:0f172a,100:1e293b&height=160&section=header&text=Ahmed%20Abderrahmen%20Jatlaoui&fontSize=32&fontColor=f8fafc&animation=fadeIn&fontAlignY=42&desc=Full-Stack%20%26%20AI%20Engineer%20%E2%80%A2%20MCP%20Tooling%20%26%20Scalable%20Systems&descAlignY=65&descSize=15&descColor=94a3b8" width="100%" />
 
-<!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&height=180&section=header&text=Ahmed%20Jatlaoui&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20and%20AI%20Engineer&descAlignY=58&descSize=18" width="100%" />
-
-<!-- Social & Portfolio Links -->
-<p>
-  <a href="https://ahmedjatlaoui.vercel.app" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=three.js&logoColor=white" alt="Portfolio" />
-  </a>
-  <a href="https://www.linkedin.com/in/ahmed-jatlaoui-7a88bb347" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-2563EB?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-</p>
-
+  <p>
+    <a href="https://ahmedjatlaoui.vercel.app"><strong>Portfolio</strong></a> &nbsp;·&nbsp;
+    <a href="https://www.linkedin.com/in/ahmed-jatlaoui-7a88bb347"><strong>LinkedIn</strong></a> &nbsp;·&nbsp;
+    <a href="https://www.npmjs.com/package/revelen"><strong>npm (Revelen)</strong></a> &nbsp;·&nbsp;
+    <a href="https://github.com/ahmedi56"><strong>GitHub</strong></a>
+  </p>
 </div>
 
 ---
 
-### 👨‍💻 About Me
+Full-Stack & AI Engineer based in **Sousse, Tunisia**, building production **Model Context Protocol (MCP)** developer tools, full-stack web platforms, and cross-platform mobile apps. Focused on AI agent orchestration, local LLM token optimization, and clean end-to-end architectures.
 
-Full-Stack & AI Engineer based in **Sousse, Tunisia**, focused on building **Model Context Protocol (MCP) developer tools**, scalable web platforms, and cross-platform mobile applications.
+### Selected Engineering Work
+
+> **[Revelen](https://github.com/ahmedi56/Revelen)** — *Published npm Package & Local MCP Proxy*  
+> Turns binary reverse engineering into a guided, step-by-step AI workflow with privacy-first local token optimization.  
+> `TypeScript` · `MCP` · `Node.js` · [View on npm](https://www.npmjs.com/package/revelen)
+
+> **[PRO-WISE](https://github.com/ahmedi56/PRO-WISE)** — *Industrial Product Intelligence Platform*  
+> End-to-end product assistance suite featuring strict RBAC, React/Vite web dashboard, React Native mobile client, and Sails/MongoDB API.  
+> `TypeScript` · `React` · `React Native` · `Node.js` · `MongoDB`
+
+> **[Freshly](https://github.com/ahmedi56/Freshly)** — *Multi-Client Services Marketplace*  
+> Full-stack booking platform with JWT auth, real-time status tracking, Next.js customer/admin portals, and an Expo mobile app.  
+> `Next.js` · `Expo` · `Express` · `SQLite`
+
+> **[AI-Front-desk](https://github.com/ahmedi56/AI-Front-desk)** — *Automated Reception & Workflow Backend*  
+> Low-latency AI request routing and automated front-desk orchestration service.  
+> `Python` · `FastAPI`
 
 ---
 
-### 🛠️ Tech Stack
+### Technical Architecture
+
+| Domain | Technologies |
+| :--- | :--- |
+| **AI & Agent Tooling** | Model Context Protocol (MCP), Local LLM Inference (`llama.cpp`), FastAPI, Docker |
+| **Frontend & Mobile** | TypeScript, React, Next.js, Three.js, React Native, Expo, Dart |
+| **Backend & Data** | Node.js, Express, Sails.js, Python, MongoDB, SQLite, REST / RBAC |
+
+---
 
 <div align="center">
-
-**Frontend & Mobile**  
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
-![Expo](https://img.shields.io/badge/React_Native_/_Expo-000020?style=flat-square&logo=expo&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
-
-**Backend & Databases**  
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-
-**AI & Developer Tooling**  
-![MCP](https://img.shields.io/badge/Model_Context_Protocol-2563EB?style=flat-square&logo=anthropic&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-
-</div>
-
----
-
-### 🚀 Featured Builds
-
-| Project | What It Does | Core Stack |
-| :--- | :--- | :--- |
-| **[Revelen](https://github.com/ahmedi56/revelen)** | Educational MCP server and local proxy turning binary reverse engineering into a step-by-step learning experience. | `TypeScript` `MCP` `Node.js` |
-| **[Wardin](https://github.com/ahmedi56/warrantyly-)** | Smart warranty management and receipt-tracking application built to organize product coverage and expiration alerts. | `TypeScript` `Full-Stack` |
-| **[Freshly](https://github.com/ahmedi56/freshly)** | Full-stack cleaning-services marketplace with Next.js web apps, Expo mobile app, and Express/SQLite API. | `Next.js` `Expo` `Express` `SQLite` |
-
----
-
-### 📊 GitHub Activity
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ahmedi56&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmedi56&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" />
+  <img height="150" src="https://github-readme-stats.vercel.app/api?username=ahmedi56&show_icons=true&hide_border=true&bg_color=0f172a&title_color=38bdf8&text_color=cbd5e1&icon_color=38bdf8" />
+  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmedi56&layout=compact&hide_border=true&bg_color=0f172a&title_color=38bdf8&text_color=cbd5e1" />
 </div>
