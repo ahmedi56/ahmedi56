@@ -1,16 +1,27 @@
 <div align="center">
 
-<!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&height=180&section=header&text=Ahmed%20Jatlaoui&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20and%20AI%20Engineer&descAlignY=58&descSize=18" alt="Ahmed Jatlaoui - Full-Stack and AI Engineer" width="100%" />
+<!-- Custom Local SVG Banner (Instant Load, Zero External Dependencies) -->
+<img src="./banner.svg" alt="Ahmed Jatlaoui - Full-Stack & AI Engineer" width="100%" />
 
-<!-- Social & Portfolio Links -->
+<br />
+
+<!-- Dynamic Typing Tagline -->
+<a href="https://ahmedjatlaoui.vercel.app">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3000&pause=1000&color=2563EB&center=true&vCenter=true&width=650&lines=Building+Model+Context+Protocol+(MCP)+Developer+Tools;Architecting+Full-Stack+Web+%26+Mobile+Applications;Shipping+Scalable+AI+%26+Data+Pipelines" alt="Typing SVG" />
+</a>
+
+<!-- Social, Contact & Status Badges -->
 <p>
   <a href="https://ahmedjatlaoui.vercel.app" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=three.js&logoColor=white" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=three.js&logoColor=38BDF8" alt="Portfolio" />
   </a>
   <a href="https://www.linkedin.com/in/ahmed-jatlaoui-7a88bb347" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/LinkedIn-2563EB?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-1D4ED8?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
+  <a href="mailto:your.email@example.com">
+    <img src="https://img.shields.io/badge/Email-0F172A?style=for-the-badge&logo=gmail&logoColor=F87171" alt="Email" />
+  </a>
+  <img src="https://img.shields.io/badge/Open_to_Opportunities-059669?style=for-the-badge" alt="Open to Opportunities" />
 </p>
 
 </div>
@@ -65,6 +76,6 @@ Full-Stack & AI Engineer based in **Sousse, Tunisia**, focused on building **Mod
 ### ![GitHub Activity](https://img.shields.io/badge/GitHub%20Activity-0F172A?style=flat-square&logo=github&logoColor=white)
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ahmedi56&show_icons=true&hide_border=true&bg_color=ffffff&title_color=0f172a&icon_color=2563eb&text_color=1e293b" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmedi56&layout=compact&hide_border=true&bg_color=ffffff&title_color=0f172a&text_color=1e293b" alt="Top Languages" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ahmedi56&theme=default" alt="GitHub Stats" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ahmedi56&theme=default" alt="Top Languages" />
 </div>
